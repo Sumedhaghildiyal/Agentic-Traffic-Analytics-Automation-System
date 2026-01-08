@@ -1,0 +1,7 @@
+pandas
+numpy
+openpyxl
+langchain
+langgraph
+langchain-groq
+typing-extensions
